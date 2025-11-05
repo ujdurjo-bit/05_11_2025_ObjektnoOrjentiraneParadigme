@@ -9,7 +9,7 @@ public class Main {
         System.out.println(student2.getIme());
         student2.setIme("Juanito Juarez de la Marca");
         student2.prikazPodataka();
-        student1.setOcjena(5);
+        student1.setOcjena(5.6);
         student1.prikazPodataka();
 
 

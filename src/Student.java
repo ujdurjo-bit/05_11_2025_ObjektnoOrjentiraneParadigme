@@ -45,9 +45,9 @@ public class Student {
         // u slučaju drugog unosa, ispisati poruku u konzoli
         if (ocjena >= 1.0 && ocjena <= 5.0) {
             this.ocjena = ocjena;
-            System.out.println("Ocjena je unesena");
+            System.out.println("Ocjena je uspješno unesena! " + ocjena);
         } else {
-            System.out.println("Pogrešan unos! Molim unesite ocjenu između 1.0 i 5.0.");
+            System.out.println("Pogrešan unos! Unijeli ste ocjenu" + ocjena "Molim unesite ocjenu između 1.0 i 5.0.");
         }
 
     }
