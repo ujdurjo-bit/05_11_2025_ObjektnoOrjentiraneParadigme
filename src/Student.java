@@ -40,7 +40,7 @@ public class Student {
     }
 
     public void setOcjena(double ocjena) {
-        this.ocjena = ocjena;
+
         //umetnuti provjeru unesene ocjene, postaviti mogućnost unosa samo ocjene od 1.0 - 5.0
         // u slučaju drugog unosa, ispisati poruku u konzoli
         if (ocjena >= 1.0 && ocjena <= 5.0) {
