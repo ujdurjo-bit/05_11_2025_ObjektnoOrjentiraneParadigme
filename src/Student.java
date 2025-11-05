@@ -47,7 +47,7 @@ public class Student {
             this.ocjena = ocjena;
             System.out.println("Ocjena je uspješno unesena! " + ocjena);
         } else {
-            System.out.println("Pogrešan unos! Unijeli ste ocjenu" + ocjena "Molim unesite ocjenu između 1.0 i 5.0.");
+            System.out.println("Pogrešan unos! Unijeli ste ocjenu " + ocjena + " Molim unesite ocjenu između 1.0 i 5.0.");
         }
 
     }
